@@ -1,0 +1,1 @@
+/* create test for journal form component */
